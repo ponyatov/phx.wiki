@@ -24,6 +24,37 @@ Note no mix.exs was found in the current directory
 $ mix archive.install hex phx_new 1.5.8
 $ mix phoenix.new hello
 ```
+```
+* creating hello/config/config.exs
+* creating hello/config/dev.exs
+* creating hello/config/prod.exs
+* creating hello/config/prod.secret.exs
+* creating hello/config/test.exs
+...
+
+Fetch and install dependencies? [Yn] Y
+* running mix deps.get
+* running mix deps.compile
+* running cd assets && npm install && node node_modules/webpack/bin/webpack.js --mode development
+
+We are almost there! The following steps are missing:
+
+    $ cd hello
+
+Then configure your database in config/dev.exs and run:
+
+    $ mix ecto.create
+
+Start your Phoenix app with:
+
+    $ mix phx.server
+
+You can also run your app inside IEx (Interactive Elixir) as:
+
+    $ iex -S mix phx.server
+
+ponyatov@debian:~/phx$ 
+```
 
 Платформа `Phoenix` создавалась руби-программистами как Rails-on-Elixir, полная функциональная замена Ruby-on-Rail с исправлением многих проблем Ruby (в основном скорость работы).
 
