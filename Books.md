@@ -10,8 +10,13 @@
 * Derek Banas [Elixir Tutorial](https://www.youtube.com/watch?v=pBNOavRoNL0)
 
 ## Phoenix
+
 * Chris McCord, Bruce Tate, José Valim **Programming Phoenix 1.4 Productive |> Reliable |> Fast**
 * Bruce A. Tate, Sophie DeBenedetto **Programming Phoenix LiveView |> Interactive Elixir Web Programming Without JavaScript**
+
+### Web-стек
+
+* https://www.youtube.com/results?search_query=elixir+cowboy
 
 ## Databases
 
