@@ -56,35 +56,40 @@ You can also run your app inside IEx (Interactive Elixir) as:
 ponyatov@debian:~/phx$ 
 ```
 
-Платформа `Phoenix` создавалась руби-программистами как Rails-on-Elixir, полная функциональная замена Ruby-on-Rail с исправлением многих проблем Ruby (в основном скорость работы). Как следствие этого, даже для пустого проекта нам придется разгрести ворох файлов, чтобы понять как устроено типичное Phoenix-приложение. 
+Платформа `Phoenix` создавалась руби-программистами как *Rails-on-Elixir*,
+полная функциональная замена *Ruby-on-Rails* с исправлением многих проблем Ruby
+(в основном скорость работы). Как следствие этого, даже для пустого проекта нам
+придется разгрести ворох файлов, чтобы понять как устроено типичное
+*Phoenix-приложение*. 
 
+Ну так, для запаха -- просто структура каталогов:
 
-
-
+```
 hello/
-hello/priv
-hello/priv/gettext
-hello/priv/gettext/en
-hello/priv/gettext/en/LC_MESSAGES
-hello/priv/repo
-hello/priv/repo/migrations
-hello/priv/static
-hello/priv/static/js
-hello/priv/static/images
-hello/priv/static/css
-hello/config
-hello/lib
-hello/lib/hello
-hello/lib/hello_web
-hello/lib/hello_web/views
-hello/lib/hello_web/templates
-hello/lib/hello_web/templates/page
-hello/lib/hello_web/templates/layout
-hello/lib/hello_web/channels
-hello/lib/hello_web/controllers
-hello/test
-hello/test/hello_web
-hello/test/hello_web/views
-hello/test/hello_web/channels
-hello/test/hello_web/controllers
-hello/test/support
+    priv/
+        gettext/
+            en/
+                LC_MESSAGES
+        repo/
+            migrations
+        static/
+            js
+            images
+            css
+    config
+    lib/
+        hello
+        hello_web/
+            views
+            templates/
+                page
+                layout
+            channels
+            controllers
+    test/
+        hello_web/
+            views
+            channels
+            controllers
+        support
+```
