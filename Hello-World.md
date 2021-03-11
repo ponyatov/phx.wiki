@@ -61,3 +61,30 @@ ponyatov@debian:~/phx$
 
 
 
+hello/
+hello/priv
+hello/priv/gettext
+hello/priv/gettext/en
+hello/priv/gettext/en/LC_MESSAGES
+hello/priv/repo
+hello/priv/repo/migrations
+hello/priv/static
+hello/priv/static/js
+hello/priv/static/images
+hello/priv/static/css
+hello/config
+hello/lib
+hello/lib/hello
+hello/lib/hello_web
+hello/lib/hello_web/views
+hello/lib/hello_web/templates
+hello/lib/hello_web/templates/page
+hello/lib/hello_web/templates/layout
+hello/lib/hello_web/channels
+hello/lib/hello_web/controllers
+hello/test
+hello/test/hello_web
+hello/test/hello_web/views
+hello/test/hello_web/channels
+hello/test/hello_web/controllers
+hello/test/support
