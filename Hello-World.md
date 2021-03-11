@@ -12,7 +12,7 @@ $ cd ~/phx ; make install
 
 ```
 $ cd ~/phx
-$ mix phoenix.new hello
+$ mix phx.new hello
 ```
 ```
 ** (Mix) The task "phoenix.new" could not be found
