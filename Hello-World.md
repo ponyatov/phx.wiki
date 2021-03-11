@@ -18,11 +18,11 @@ $ mix phoenix.new hello
 ** (Mix) The task "phoenix.new" could not be found
 Note no mix.exs was found in the current directory
 ```
-Ошибка возникает если у вас ещё не установлены шаблоны проектов: https://hexdocs.pm/phoenix/installation.html#phoenix
+Ошибка возникает потому что генератор проектов обновился, или у вас ещё не установлены шаблоны проектов: https://hexdocs.pm/phoenix/installation.html#phoenix
 
 ```
 $ mix archive.install hex phx_new 1.5.8
-$ mix phoenix.new hello
+$ mix phx.new hello
 ```
 ```
 * creating hello/config/config.exs
