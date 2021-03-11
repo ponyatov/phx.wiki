@@ -92,4 +92,7 @@ hello/
             channels
             controllers
         support
+    assets/
+    deps/
+    _build/
 ```
