@@ -18,6 +18,12 @@ $ mix phoenix.new hello
 ** (Mix) The task "phoenix.new" could not be found
 Note no mix.exs was found in the current directory
 ```
+Ошибка возникает если у вас ещё не установлены шаблоны проектов: https://hexdocs.pm/phoenix/installation.html#phoenix
+
+```
+$ mix archive.install hex phx_new 1.5.8
+$ mix phoenix.new hello
+```
 
 Платформа `Phoenix` создавалась руби-программистами как Rails-on-Elixir, полная функциональная замена Ruby-on-Rail с исправлением многих проблем Ruby (в основном скорость работы).
 
