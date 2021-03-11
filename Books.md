@@ -1,5 +1,7 @@
 # Книги и ссылки
 
+* [Telegram-группа](https://t.me/proelixir)
+
 ## Elixir
 
 * Юрич Саша [Elixir в действии](https://www.ozon.ru/product/elixir-v-deystvii-yurich-sasha-217051443/) ДМК Пресс 2020
