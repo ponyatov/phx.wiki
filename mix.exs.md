@@ -46,6 +46,4 @@ end
 
 ## `deps`
 
-```
-$ mix deps.get
-```
+[[mix deps.get]]
