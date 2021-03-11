@@ -12,7 +12,11 @@ $ cd ~/phx ; make install
 
 ```
 $ cd ~/phx
-$ 
+$ mix phoenix.new hello
+```
+```
+** (Mix) The task "phoenix.new" could not be found
+Note no mix.exs was found in the current directory
 ```
 
 Платформа `Phoenix` создавалась руби-программистами как Rails-on-Elixir, полная функциональная замена Ruby-on-Rail с исправлением многих проблем Ruby (в основном скорость работы).
